@@ -231,3 +231,112 @@ footer {
         max-width: 350px;
     }
 }
+
+/* Reservation Section */
+.reservations {
+    background-color: #eee1d1;
+    padding: 80px 20px;
+}
+
+.reservation-container {
+    max-width: 800px;
+    margin: auto;
+    background: white;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+}
+
+.reservation-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.reservation-heading h2 {
+    color: #9b2929;
+    font-size: 36px;
+    margin-bottom: 12px;
+}
+
+.reservation-heading p {
+    font-size: 17px;
+}
+
+.form-row {
+    display: flex;
+    gap: 20px;
+}
+
+.form-group {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 22px;
+}
+
+.form-group label {
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    padding: 13px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 16px;
+    font-family: Arial, sans-serif;
+    width: 100%;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    outline: 2px solid #9b2929;
+    border-color: #9b2929;
+}
+
+.reservation-button {
+    width: 100%;
+    padding: 16px;
+    background: #9b2929;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 17px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.reservation-button:hover {
+    background: #701c1c;
+}
+
+#confirmation {
+    text-align: center;
+    margin-top: 20px;
+    color: #287a3d;
+    font-weight: bold;
+}
+
+/* Improved Contact Section */
+.contact-details {
+    margin-top: 25px;
+}
+
+/* Mobile Improvements */
+@media (max-width: 650px) {
+    .form-row {
+        flex-direction: column;
+        gap: 0;
+    }
+
+    .reservation-container {
+        padding: 25px 18px;
+    }
+
+    .reservation-heading h2 {
+        font-size: 30px;
+    }
+}
